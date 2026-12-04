@@ -1,0 +1,3 @@
+.project-gallery > .project-video {
+  grid-column: 1 / -1;
+}

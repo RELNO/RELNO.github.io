@@ -1,0 +1,6 @@
+.project-gallery-item:last-child {
+  grid-column: 1 / -1;
+  justify-self: center;
+  max-width: 62rem;
+  width: 100%;
+}

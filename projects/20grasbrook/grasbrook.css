@@ -1,0 +1,7 @@
+.project-lead .project-video video {
+  object-fit: contain;
+}
+
+.project-gallery > :nth-child(-n+3) {
+  grid-column: 1 / -1;
+}

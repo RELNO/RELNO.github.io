@@ -1,0 +1,65 @@
+---
+workSlug: "septum"
+title: "SEPTUM"
+listTitle: "Septum"
+subtitle: "A synagogue partition designed for spatial equality"
+metaDescription: "A 2005 competition-winning synagogue proposal that turns the central partition into a shared spine for light, books, and movement."
+dateModified: "2026-12-04"
+order: 340
+imageSrc: "projects/04kolech/0.jpg"
+themes:
+  - "architecture"
+  - "award"
+badges:
+  - label: "Portfolio pages"
+    link: "/noyman_pf_25.pdf#page=77"
+  - label: "Press: Haaretz (Hebrew, archived)"
+    link: "https://web.archive.org/web/20250722110531/https://www.haaretz.co.il/gallery/2005-11-16/ty-article/0000017f-eb2f-dc91-a17f-ffafb9d50000"
+credits:
+  - label: "Year"
+    value: "2005"
+  - label: "Location"
+    value: "Tel Aviv, Israel"
+  - label: "Competition"
+    value: "The Synagogue as a Space of Equality, Kolech (Religious Women's Forum)"
+  - label: "Award"
+    value: "First place, 2005"
+  - label: "Team"
+    value: "Ariel Noyman"
+  - label: "Exhibition"
+    value: "Synagogues as Spaces of Equality, The Museum of Israeli Art, Ramat Gan, 2005"
+carouselItems:
+  - type: "image"
+    src: "projects/04kolech/1.jpg"
+    alt: "Entrance perspective, seating plan and cross sections showing the divider within the synagogue."
+  - type: "image"
+    src: "projects/04kolech/3.jpg"
+    alt: "Cutaway with colored routes showing how people reach the two seating areas alongside the central divider."
+    caption: "Circulation routes along the central partition connecting the entrance to both seating halls."
+  - type: "image"
+    src: "projects/04kolech/4.jpg"
+    alt: "A ramp leads past trees to the gap between the synagogue’s two white walls."
+  - type: "image"
+    src: "projects/04kolech/5.jpg"
+    alt: "Timber model of the synagogue with a recessed entrance and broad steps facing the street."
+  - type: "image"
+    src: "projects/04kolech/6.jpg"
+    alt: "Exploded view of the roof, seating and central partition, with the entrance path highlighted in red."
+  - type: "image"
+    src: "projects/04kolech/7.jpg"
+    alt: "Overhead view of the synagogue and its narrow forecourt inside a city block."
+  - type: "image"
+    src: "projects/04kolech/8.jpg"
+    alt: "Interior view looking across stepped seating to the long divider beside the aisle."
+  - type: "image"
+    src: "projects/04kolech/10.jpg"
+    alt: "Bird’s-eye view of the two walls enclosing the prayer hall and its tree-lined approach."
+  - type: "image"
+    src: "projects/04kolech/11.jpg"
+    alt: "Close view of the timber model showing the slatted side wall and stepped forecourt."
+---
+In traditional Orthodox synagogues, a physical partition separates men and women, often relegating women to a peripheral balcony or screened corner. Organized by the religious women’s forum Kolech, the 2005 competition asked architects and students to grant women equal presence on the main floor while upholding halakhic spatial separation.
+
+Instead of treating the partition as a thin blind wall, we thickened it into the building’s central spine. Entering from the street across a tree-lined ramp and recessed courtyard, worshippers step straight into this habitable divider. The structure places men’s and women’s seating symmetrically on the same datum, flanking the central axis on equal footing.
+
+Built into the thickness of the partition are the shared entry aisle, circulation paths, prayer-book storage, and overhead daylighting. Both halls draw light and access from the same architectural element, turning a boundary of separation into a shared instrument of communal ritual. The proposal received first place and was exhibited at the Museum of Israeli Art in Ramat Gan.

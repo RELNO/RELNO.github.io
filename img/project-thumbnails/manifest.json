@@ -1,0 +1,1138 @@
+{
+  "version": 1,
+  "settings": {
+    "format": "webp",
+    "quality": 88,
+    "targetWidths": [
+      400,
+      800,
+      1200
+    ],
+    "crop": "center-square"
+  },
+  "projects": {
+    "00about": {
+      "source": "sections/an.png",
+      "sourceSha256": "b791bae560be376735cf996cba6c6f77945a2db756e11c717c3074fd5447823e",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/00about-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/00about-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/00about-892.webp",
+          "width": 892,
+          "height": 892
+        }
+      ]
+    },
+    "04kolech": {
+      "source": "projects/04kolech/0.jpg",
+      "sourceSha256": "fb6b406d7dc21f5d4cbe69d57b38655852cb176abe0a428185c03261fb3884af",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/04kolech-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    "06mosaic": {
+      "source": "projects/06mosaic/mosaic-site-plan.jpg",
+      "sourceSha256": "d95635974d07ed4634700a0ef05b3d650789fab9496d89ed6fd4719e367faf39",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/06mosaic-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/06mosaic-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/06mosaic-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "07greenpeace": {
+      "source": "projects/07greenpeace/Greenpeace.jpg",
+      "sourceSha256": "6bc3d731eb0c4bcc3df2a4502ded005c043fceb64b28480ba37727dd7774d86a",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/07greenpeace-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/07greenpeace-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/07greenpeace-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "07kivutz": {
+      "source": "projects/07kivutz/landmall-perspective.jpg",
+      "sourceSha256": "49fca46e761930a34a73ffd9495e13801956c5563faeb4c29e3cdfccd68338b4",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/07kivutz-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/07kivutz-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/07kivutz-932.webp",
+          "width": 932,
+          "height": 932
+        }
+      ]
+    },
+    "07seafacade": {
+      "source": "projects/07seafacade/jaffa-waterfront-plan.jpg",
+      "sourceSha256": "3fc70ac24c7c6c17c741edf5b42a868387812a983c595ea6d3ea7949cec94a02",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/07seafacade-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/07seafacade-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/07seafacade-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "08fictional": {
+      "source": "projects/08fictional/hasharon-vision.jpg",
+      "sourceSha256": "0758ce0305cb57571f9e10f086194a1a647c17bdee0d0524370872632d059261",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/08fictional-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/08fictional-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/08fictional-1139.webp",
+          "width": 1139,
+          "height": 1139
+        }
+      ]
+    },
+    "08greenwash": {
+      "source": "projects/08greenwash/amial-tower.jpg",
+      "sourceSha256": "31209f0f8fdc67ef0215bded745f720fc3531664c1c70535968ee399072af933",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/08greenwash-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/08greenwash-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/08greenwash-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "08learnchina": {
+      "source": "projects/08learnchina/tel-aviv-concept.jpg",
+      "sourceSha256": "c48f181d4588630a99302990e3f1bfa52f42b06d02b6cbda6473bb39828da49c",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/08learnchina-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/08learnchina-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/08learnchina-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "08ordos": {
+      "source": "projects/08ordos/main.jpg",
+      "sourceSha256": "69565d4122643b010cb981a24621674ac784d66a55c18566fbde929c5db22905",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/08ordos-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/08ordos-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/08ordos-1199.webp",
+          "width": 1199,
+          "height": 1199
+        }
+      ]
+    },
+    "09beit": {
+      "source": "projects/09beit/5.jpg",
+      "sourceSha256": "6e0e20c59bbb47a9b044214a917c0f9720c1ede54557577e50f255778225841f",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/09beit-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/09beit-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/09beit-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "09dubai": {
+      "source": "projects/09dubai/1.jpeg",
+      "sourceSha256": "cedb21ac4c34f948547933351c4791cbd2e974b9f01682753c3f66d04acbc926",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/09dubai-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/09dubai-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/09dubai-1125.webp",
+          "width": 1125,
+          "height": 1125
+        }
+      ]
+    },
+    "09telaviv": {
+      "source": "projects/09telaviv/0.jpg",
+      "sourceSha256": "9bf276d426e56a9d20cb9a832bcc9e612e1cc315172ae70aa690ab629091db13",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/09telaviv-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    "10academic": {
+      "source": "projects/10academic/0.jpg",
+      "sourceSha256": "fd540f35d55d1c78a228324808bf26ae9cd9a533c277bad6d1302f8a845a7bed",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/10academic-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/10academic-762.webp",
+          "width": 762,
+          "height": 762
+        }
+      ]
+    },
+    "10israelmuseum": {
+      "source": "projects/10israelmuseum/0.jpg",
+      "sourceSha256": "5833fd900bfc1f04d4012c311027a283000ec3f633e1ffd45bf568fe71522c7a",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/10israelmuseum-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/10israelmuseum-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/10israelmuseum-938.webp",
+          "width": 938,
+          "height": 938
+        }
+      ]
+    },
+    "10motj": {
+      "source": "projects/10motj/0.jpg",
+      "sourceSha256": "8b41448a8e37073637669dd8784be1a73e6561ff3ac74bab4e6c0cccfa4ecca0",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/10motj-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/10motj-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/10motj-849.webp",
+          "width": 849,
+          "height": 849
+        }
+      ]
+    },
+    "10stumps": {
+      "source": "projects/10stumps/0.jpg",
+      "sourceSha256": "75048c3311d6b6cd35408cf992d7b959173bd74cfdff618c052cc9718be5cebd",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/10stumps-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/10stumps-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/10stumps-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "11pushkinsky": {
+      "source": "projects/11pushkinsky/0.jpg",
+      "sourceSha256": "ed21cd64504c3142a881b34ecbf7ca1422effb07639ad21a1c7407323870c972",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/11pushkinsky-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/11pushkinsky-714.webp",
+          "width": 714,
+          "height": 714
+        }
+      ]
+    },
+    "11station5": {
+      "source": "projects/11station5/0.png",
+      "sourceSha256": "a2e3be361ddfe3416ba00133ae2412477f3519865c1d77e40e6528080a407b2d",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/11station5-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/11station5-719.webp",
+          "width": 719,
+          "height": 719
+        }
+      ]
+    },
+    "12nli": {
+      "source": "projects/12nli/site2.jpg",
+      "sourceSha256": "76eb23d028d9a32796a48446f89c5e3e88056a33c3496f259e0d2f94337e206c",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/12nli-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/12nli-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/12nli-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "12yadlebanim": {
+      "source": "projects/12yadlebanim/2_06.jpeg",
+      "sourceSha256": "119769d3b0eb76d77d1306f8a5af215fab578c421cab71ceef0bcbfe925b75c7",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/12yadlebanim-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/12yadlebanim-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/12yadlebanim-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "14mloop": {
+      "source": "projects/14mloop/0.png",
+      "sourceSha256": "2f4df66e815c9c797cf1b442b73617b5732124055c51a487bff25ad3c7a3aea6",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/14mloop-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/14mloop-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/14mloop-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "14rbd": {
+      "source": "projects/14rbd/0.jpg",
+      "sourceSha256": "cd1aca4e42808c773af082f78ea6aff878f98ed69ae4c9222b5ede7408fb78fb",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/14rbd-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    "14resindustrial": {
+      "source": "projects/14resindustrial/0.jpg",
+      "sourceSha256": "34f6208b62a3540b8aeef6853487c2a64d09cd60be730294b03cd6eacbb415dc",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/14resindustrial-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/14resindustrial-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/14resindustrial-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "15brt": {
+      "source": "projects/15brt/0.jpg",
+      "sourceSha256": "5d549e5a97cb520adb8f83d21acb62e4fc9792f1a6374a9b43525b9e69d92e05",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/15brt-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/15brt-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/15brt-1000.webp",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "15newman": {
+      "source": "projects/15newman/0.jpg",
+      "sourceSha256": "c4136f6f7850489a70edfd825919aa39d0e5a429180a3387e95004bef746975f",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/15newman-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/15newman-683.webp",
+          "width": 683,
+          "height": 683
+        }
+      ]
+    },
+    "15thesis": {
+      "source": "projects/15thesis/0.jpg",
+      "sourceSha256": "b5973e4e36f2c8263a650eb8287a3db53fd50e0f7d23216469654476ffde3bf1",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/15thesis-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/15thesis-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/15thesis-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "16accessorizing": {
+      "source": "projects/16accessorizing/boston-collage.jpg",
+      "sourceSha256": "cadfba517dd99977c73610710f4817bbf5692b76133913b8c012e2ba98451bda",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/16accessorizing-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/16accessorizing-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/16accessorizing-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "16csar": {
+      "source": "projects/16csar/0.jpg",
+      "sourceSha256": "73b4df47d0a491596ccc8e53c896edea1e4c16e6c5c009a6b693b37a7a21f1ce",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/16csar-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/16csar-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/16csar-999.webp",
+          "width": 999,
+          "height": 999
+        }
+      ]
+    },
+    "16fp": {
+      "source": "projects/16fp/0.jpg",
+      "sourceSha256": "94002ac8004cecd1112c6d01555ad400d27bfbfd47e3c5df18c626b18d01b497",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/16fp-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/16fp-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/16fp-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "16priorities": {
+      "source": "projects/16priorities/interactive-table-suggested-sites.jpeg",
+      "sourceSha256": "2bff1d26438d5c3a95b951bbd0100e6a8442518678d79ea9a46f1618cfddb998",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/16priorities-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/16priorities-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/16priorities-933.webp",
+          "width": 933,
+          "height": 933
+        }
+      ]
+    },
+    "17cityio": {
+      "source": "projects/17cityio/0.png",
+      "sourceSha256": "cde9cdd951310a7cc54864643a0e2011fdb119ae19f0fa94e94620eaf22c4d3e",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/17cityio-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/17cityio-764.webp",
+          "width": 764,
+          "height": 764
+        }
+      ]
+    },
+    "17csjs": {
+      "source": "projects/17csjs/0.jpg",
+      "sourceSha256": "95805c7e0d6d26d3092a04e584da8d707e832def55abfa40de0a222ad6f1081c",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/17csjs-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/17csjs-667.webp",
+          "width": 667,
+          "height": 667
+        }
+      ]
+    },
+    "18andorra": {
+      "source": "projects/18andorra/caldea-installation.jpg",
+      "sourceSha256": "e32d86dc0d339236cd0fee123a3ea8baad8ba1cf76ac2dfdd95b1366337b3d45",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/18andorra-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/18andorra-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/18andorra-1095.webp",
+          "width": 1095,
+          "height": 1095
+        }
+      ]
+    },
+    "18cooper": {
+      "source": "projects/18cooper/0.jpg",
+      "sourceSha256": "bff0c9f081757cb49a0dc82d173fd2cad9f73e7c82ce243c99127155809f83c8",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/18cooper-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/18cooper-500.webp",
+          "width": 500,
+          "height": 500
+        }
+      ]
+    },
+    "18mobcho": {
+      "source": "projects/18mobcho/0.png",
+      "sourceSha256": "37cf174c8c78e70e9958aeb927ba90843fbd18ff5fbb3e52a005ca9d62d253e7",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/18mobcho-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/18mobcho-719.webp",
+          "width": 719,
+          "height": 719
+        }
+      ]
+    },
+    "18revurb": {
+      "source": "projects/18revurb/0.png",
+      "sourceSha256": "64f448adb4d4fefe36f4a60c9e36fcbe788d189051417d93e8c231afd1ae3be2",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/18revurb-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/18revurb-719.webp",
+          "width": 719,
+          "height": 719
+        }
+      ]
+    },
+    "18volpe": {
+      "source": "projects/18volpe/volpe-table.jpg",
+      "sourceSha256": "a71080537016d0df7402f290b78dcf5cf064715113820b3de384c8c45feeb614",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/18volpe-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/18volpe-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/18volpe-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "19deepscope": {
+      "source": "projects/19deepscope/observer-cover.webp",
+      "sourceSha256": "62cf6a01d4b7b4393a1d7e6f956a8309f8c49a3691adc3804e504e2261effbc9",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/19deepscope-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/19deepscope-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/19deepscope-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "19nibn": {
+      "source": "projects/19nibn/site10.jpg",
+      "sourceSha256": "1a121a41fd601178b3c4c598c1845479f7ea55cc5de8c3cfe92ac1c078078d28",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/19nibn-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/19nibn-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/19nibn-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "19oldnewcities": {
+      "source": "projects/19oldnewcities/popescu-cap.-7-1.jpg",
+      "sourceSha256": "cc07aa523473f4acf3a9b83790db84e191ca6eb80ea368ac5503e9c563bc3e4b",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/19oldnewcities-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/19oldnewcities-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/19oldnewcities-910.webp",
+          "width": 910,
+          "height": 910
+        }
+      ]
+    },
+    "20corktown": {
+      "source": "projects/20corktown/corktown-cover.jpg",
+      "sourceSha256": "5375320e2f778f0fb5dcbbe06de347835dce74ed89e60c4114b2f16fbb983d2f",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/20corktown-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/20corktown-720.webp",
+          "width": 720,
+          "height": 720
+        }
+      ]
+    },
+    "20grasbrook": {
+      "source": "projects/20grasbrook/grasbrook-proposals.jpg",
+      "sourceSha256": "81f9080bb3d7b76fc5644e06b8f2e5554c8e46d06efa19f18504c9f9d2af0fd5",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/20grasbrook-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/20grasbrook-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/20grasbrook-1080.webp",
+          "width": 1080,
+          "height": 1080
+        }
+      ]
+    },
+    "20portcity": {
+      "source": "projects/20portcity/passenger-agents.jpg",
+      "sourceSha256": "387ec263cad2eb51760642b00e202440b0bbccafe8263848a7fb3780340125f6",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/20portcity-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/20portcity-760.webp",
+          "width": 760,
+          "height": 760
+        }
+      ]
+    },
+    "20rechamps": {
+      "source": "projects/20rechamps/0.png",
+      "sourceSha256": "49f3d5876babb0b1d04f96e8dca96bee1b88321686101701744e183360479121",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/20rechamps-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/20rechamps-719.webp",
+          "width": 719,
+          "height": 719
+        }
+      ]
+    },
+    "22cityscope": {
+      "source": "projects/22cityscope/cityscope-professional-ed.jpg",
+      "sourceSha256": "435826c3ab0433d32a00112f4f543995f58a3b1745eac858c02b4ab483523325",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/22cityscope-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/22cityscope-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/22cityscope-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "23costanera": {
+      "source": "projects/23costanera/costanera-textured-waterfront.jpg",
+      "sourceSha256": "9d9cd58c752ab1a1d754d28507083766edc24628b4d110cd91c60ab97c6e16ea",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/23costanera-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/23costanera-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/23costanera-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "23nur": {
+      "source": "projects/23nur/nur-lab-interior.jpg",
+      "sourceSha256": "7fa159b245083bc7b16a982453d9af9015554a6c2fc83b122194b8b6794539bf",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/23nur-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/23nur-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/23nur-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "24travelagent": {
+      "source": "projects/24travelagent/0.jpg",
+      "sourceSha256": "3e8e9a3f57c1487650a6234e86e8b6f37f2a5b498b32889eb92eb664402530ac",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/24travelagent-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/24travelagent-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/24travelagent-1110.webp",
+          "width": 1110,
+          "height": 1110
+        }
+      ]
+    },
+    "25shelter": {
+      "source": "projects/25shelter/shelter-coverage-thumbnail.jpg",
+      "sourceSha256": "8ed89aa84eaf8328d6d30a29cae7330c0eda117c6b5296140e2660e605f38383",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/25shelter-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/25shelter-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/25shelter-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "25streetknowledge": {
+      "source": "projects/25streetknowledge/street-knowledge-thumbnail.png",
+      "sourceSha256": "94e2ce85ae9713ab9714243c2519a6e8f6781dd027848d044a7076d5d0ad3c2f",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/25streetknowledge-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/25streetknowledge-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/25streetknowledge-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "26agents": {
+      "source": "projects/26agents/campus-simulation-cover.jpg",
+      "sourceSha256": "ae5bc99eefd50791637d303d8ee6c5697649edc57d49423677e5ca787936659e",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/26agents-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/26agents-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/26agents-1180.webp",
+          "width": 1180,
+          "height": 1180
+        }
+      ]
+    },
+    "26charrette": {
+      "source": "projects/26charrette/mit_studio.jpeg",
+      "sourceSha256": "10fa5cdebd911a9babe0dd245957d46079ae460852fa3386debdfba2f48697bf",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/26charrette-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/26charrette-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/26charrette-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "26computer": {
+      "source": "projects/26computer/a-comp.jpeg",
+      "sourceSha256": "94adfd0b872b8769789b59ae2ec2f7b79eafd1cea95fb3dedee5796d3b61d734",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/26computer-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/26computer-720.webp",
+          "width": 720,
+          "height": 720
+        }
+      ]
+    },
+    "26emergence": {
+      "source": "projects/26emergence/living-systems.jpg",
+      "sourceSha256": "aeedeb0772a44ee782caa8394248d804524df2076fcd874aa2bdffa27b70f061",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/26emergence-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/26emergence-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/26emergence-810.webp",
+          "width": 810,
+          "height": 810
+        }
+      ]
+    },
+    "26gridnberg": {
+      "source": "projects/26gridnberg/gridnberg.jpeg",
+      "sourceSha256": "80479c73300733c12249e157ed8e1cca330ea0f927e5ac1906cc58a3b52e1927",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/26gridnberg-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/26gridnberg-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/26gridnberg-1200.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "26info5420": {
+      "source": "projects/26info5420/gowanus-canal.png",
+      "sourceSha256": "f07531613c07b89ab7e6547da08c2eed1dd011720a73c4495bd1c490afda8b1c",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/26info5420-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/26info5420-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/26info5420-1086.webp",
+          "width": 1086,
+          "height": 1086
+        }
+      ]
+    },
+    "26saintdie": {
+      "source": "projects/26saintdie/saint-die-model.webp",
+      "sourceSha256": "916354bf8b1fcb29f01636a6d1967c322ee3a1c9f0a8b26740f03c05b36dcf68",
+      "variants": [
+        {
+          "src": "/img/project-thumbnails/26saintdie-400.webp",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "/img/project-thumbnails/26saintdie-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "/img/project-thumbnails/26saintdie-1080.webp",
+          "width": 1080,
+          "height": 1080
+        }
+      ]
+    }
+  }
+}

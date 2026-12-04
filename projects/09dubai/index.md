@@ -1,0 +1,58 @@
+---
+workSlug: "the-8th-souk"
+title: "The 8th Souk"
+subtitle: "Cultural market proposal for Deira, Dubai"
+metaDescription: "Third-prize proposal for the 2009 2A Du(b)ailities competition, inserting a cultural market for storytelling and exchange into Deira’s souk district."
+dateModified: "2026-12-04"
+order: 290
+imageSrc: "projects/09dubai/1.jpeg"
+themes:
+  - "architecture"
+  - "award"
+credits:
+  - label: "Year"
+    value: "2009"
+  - label: "Location"
+    value: "Deira, Dubai, UAE"
+  - label: "Competition"
+    value: "Du(b)ailities, 2A Architecture & Art Magazine"
+  - label: "Award"
+    value: "Third place, 2009"
+  - label: "Team"
+    value: "Ariel Noyman"
+badges:
+  - label: "Portfolio pages"
+    link: "/noyman_pf_25.pdf#page=81"
+carouselItems:
+  - type: "image"
+    src: "projects/09dubai/1.jpeg"
+    alt: "Street rendering of the souk’s gold lattice buildings beside the existing market."
+  - type: "image"
+    src: "projects/09dubai/2.jpeg"
+    alt: "A narrow passage between a slotted wall and the patterned screen draws visitors through the souk."
+  - type: "image"
+    src: "projects/09dubai/3.jpeg"
+    alt: "Illuminated model showing several exhibition volumes opening onto a common passage."
+  - type: "image"
+    src: "projects/09dubai/press-1.jpg"
+    alt: "Competition board pairing a street view with diagrams of the market’s circulation."
+  - type: "image"
+    src: "projects/09dubai/press-2.jpg"
+    alt: "Map locating the proposed eighth souk in Dubai’s market district, with a street section below."
+    caption: "A new market for exchanging stories inserted along the pedestrian route through Deira’s souks."
+  - type: "image"
+    src: "projects/09dubai/press-3.jpg"
+    alt: "Site plan and sections showing how the new exhibition spaces meet the market street."
+  - type: "image"
+    src: "projects/09dubai/press-4.jpg"
+    alt: "Assembly diagrams showing how patterned screens wrap different exhibition units."
+  - type: "image"
+    src: "projects/09dubai/press-5.jpg"
+    alt: "Wall section and pattern studies explaining how the screen shades an exhibition space."
+  - type: "image"
+    src: "projects/09dubai/press-6.jpg"
+    alt: "Street perspective and illuminated elevation showing the public route at two scales."
+---
+Deira’s historic commercial district is organized around seven specialized markets, or souks. Responding to the 2009 2A Du(b)ailities competition, we proposed an eighth souk that adopts the spatial unit of the traditional market to trade in stories, broadcasts, and public learning rather than spices or textiles.
+
+Inserted directly into the existing pedestrian route, shaded passages link listening walls, recording studios, lounges, and classrooms of varying scale. Passersby can engage with a brief display along the street or step inside quieter rooms for extended talks and workshops. Lightweight, recyclable exhibition units are wrapped in a perforated mashrabiya screen that filters desert sunlight and channels airflow, paired with passive cooling and rooftop photovoltaics.

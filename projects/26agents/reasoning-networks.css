@@ -1,0 +1,6 @@
+.project-lead .project-video video {
+  margin-inline: auto;
+  max-width: 100%;
+  object-fit: contain;
+  width: auto;
+}
